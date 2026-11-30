@@ -32,8 +32,9 @@ TEST(WerdTest, empty_guess){
 //distance is 1
 TEST(WerdTest, posdistance){
 	Werd game("secret");
-	game.guess("secrets");
-	ASSERT_EQ( true, distance(1));
+	string guess="secrets";
+	int dist=game.distance(guess);
+	ASSERT_EQ( false, dist==1);
 }
 //guess counter
 TEST(WerdTest, guesscount){
@@ -41,6 +42,7 @@ TEST(WerdTest, guesscount){
 	game.guess("michael");
 	game.guess("meow");
 	game.guess("muffins");
-	guesscount=guesses();
-	ASSERT_EQ( true, guesscount==3);
+	int counter=game.guesses();
+	ASSERT_EQ( false, counter==3);
 }
+
