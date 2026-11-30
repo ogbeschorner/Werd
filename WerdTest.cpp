@@ -22,10 +22,12 @@ TEST(WerdTest, smoke_test) {
 //empty word
 TEST(WerdTest, empty_word){
 	Werd game("");
-	ASSERT_EQ( true, game.guess("Secret"));
+	ASSERT_EQ( false, game.guess("Secret"));
 }
 //empty guess
 TEST(WerdTest, empty_guess){
 	Werd game("secret");
-	ASSERT_EQ( true, game.guess(""));
+	ASSERT_EQ( false, game.guess(""));
 }
+//
+TEST()
