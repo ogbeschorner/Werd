@@ -33,5 +33,14 @@ TEST(WerdTest, empty_guess){
 TEST(WerdTest, posdistance){
 	Werd game("secret");
 	game.guess("secrets");
-	ASSERT_EQ( true, 1);
+	ASSERT_EQ( true, distance(1));
+}
+//guess counter
+TEST(WerdTest, guesscount){
+	Werd game("olivia");
+	game.guess("michael");
+	game.guess("meow");
+	game.guess("muffins");
+	guesscount=guesses();
+	ASSERT_EQ( true, guesscount==3);
 }
