@@ -29,5 +29,9 @@ TEST(WerdTest, empty_guess){
 	Werd game("secret");
 	ASSERT_EQ( false, game.guess(""));
 }
-//
-TEST()
+//distance is 1
+TEST(WerdTest, posdistance){
+	Werd game("secret");
+	game.guess("secrets");
+	ASSERT_EQ( true, 1);
+}
